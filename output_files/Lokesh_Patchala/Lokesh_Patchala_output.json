@@ -1,0 +1,15 @@
+[
+    {
+        "contact_info": [
+            {
+                "mail": "yaswanth.gotham@gmail.com",
+                "contact_number": "",
+                "recruiter_name": "Yawanth Gotham",
+                "linkedin_url": ""
+            }
+        ],
+        "subject": "Application for Full Stack Developer Position",
+        "mail_draft": "<p>Hi Yawanth,</p><p>I hope you are doing well. My name is Lokesh Patchala, and I am writing to express my interest in the Full Stack Developer position posted. With over 8 years of experience in developing modern and responsive single-page web applications using the Typescript stack, particularly Angular 12+, I believe I am well-suited for this role.</p><p>My experience includes integrating REST APIs using NodeJS/NestJS frameworks and a solid understanding of JavaScript, HTML5, and CSS. I have also worked extensively with automated testing frameworks such as Jest and Cypress, ensuring high code quality and functionality.</p><p>Moreover, I have foundational knowledge of GraphQL APIs and experience with NX Monorepo and AWS, which align with the bonuses mentioned in the job description.</p><p>I am excited about the opportunity to bring my expertise to your team and would appreciate the opportunity to discuss my qualifications further. Thank you for your time and consideration.</p><p>Best Regards,<br>Lokesh Patchala<br>+1 (571) 399 6154</p>",
+        "job_id": "4302400475"
+    }
+]
